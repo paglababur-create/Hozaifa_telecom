@@ -1,0 +1,9 @@
+
+{
+  "name": "Telecom Plus Digital Hub",
+  "description": "A modern, responsive web application for a telecom shop featuring product listings, service details, and an AI-powered customer assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
